@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>G Force Tyres - MOT Test & Tyre Shop Aldershot</title>
+  <meta name="description" content="G Force Tyres - MOT Test & Tyre Shop Aldershot. MOTs, tyre fitting, wheel alignment, brakes, suspension, diagnostics and more. 183 Ash Road, Aldershot. Call 01252 323077." />
+  <link rel="icon" href="https://gforcetyres.co.uk/wp-content/uploads/2022/09/gforce-logo.png" type="image/png" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    :root{
+      --brand-red:#c8102e;
+      --brand-dark:#111111;
+      --muted:#5a6a76;
+      --max-width:1120px;
+      --transition:0.28s cubic-bezier(.2,.9,.2,1);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;color:var(--brand-dark);background:#fff;-webkit-font-smoothing:antialiased;}
+    a{color:var(--brand-red);text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px}
+
+    /* Header */
+    header{
+      position:fixed;top:0;left:0;right:0;height:68px;
+      background:linear-gradient(180deg, rgba(17,17,17,0.98), rgba(17,17,17,0.94));
+      color:#fff;display:flex;align-items:center;gap:16px;padding:0 18px;z-index:1200;
+      transition:box-shadow var(--transition);
+    }
+    .logo-wrap{display:flex;align-items:center;gap:12px}
+    .logo-wrap img{height:44px}
+    .brand{font-weight:700;font-size:16px;white-space:nowrap;color:#fff}
+    nav.desktop-nav{margin-left:auto;display:flex;align-items:center;gap:18px}
+    .nav-links{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    .nav-links a{color:#fff;font-weight:600;padding:8px 10px;border-radius:6px}
+    .nav-links a:hover{background:rgba(255,255,255,0.04)}
+    .cta-phone{background:var(--brand-red);color:#fff;padding:8px 12px;border-radius:8px;font-weight:700;border:2px solid rgba(0,0,0,0.12)}
+
+    /* Mobile toggle */
+    .mobile-toggle{display:none;margin-left:auto;background:transparent;border:0;color:#fff;font-size:20px;padding:8px;cursor:pointer}
+
+    /* Slide-in mobile menu */
+    .mobile-drawer{
+      position:fixed;top:0;right:-320px;width:320px;height:100vh;background:linear-gradient(180deg,#0d0d0d,#111);box-shadow:-18px 0 40px rgba(8,8,10,0.45);z-index:1300;
+      transition:right var(--transition);
+      display:flex;flex-direction:column;padding:20px;gap:12px;
+    }
+    .mobile-drawer.open{right:0}
+    .mobile-drawer .close-btn{align-self:flex-end;background:transparent;border:0;color:#fff;font-size:20px;cursor:pointer}
+    .mobile-drawer nav{margin-top:22px;display:flex;flex-direction:column;gap:10px}
+    .mobile-drawer a{color:#fff;padding:10px;border-radius:8px}
+    .mobile-drawer a:hover{background:rgba(255,255,255,0.04)}
+    .drawer-footer{margin-top:auto;color:#cfcfcf;font-size:13px}
+
+    /* Hero */
+    .hero{height:92vh;min-height:420px;background-position:center;background-size:cover;background-repeat:no-repeat;display:flex;align-items:center;justify-content:center;position:relative;margin-top:68px}
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.62));}
+    .hero-inner{position:relative;z-index:2;text-align:center;color:#fff;padding:0 18px;max-width:980px}
+    .hero h1{font-size:clamp(26px,5vw,56px);margin:0 0 12px;font-weight:800}
+    .hero p{margin:0 0 18px;color:#e8eef9;font-weight:500}
+    .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .btn{display:inline-block;padding:12px 18px;border-radius:8px;font-weight:700}
+    .btn-primary{background:var(--brand-red);color:#fff}
+    .btn-outline{background:transparent;border:2px solid rgba(255,255,255,0.12);color:#fff}
+
+    /* Sections */
+    section{padding:40px 18px}
+    .container.section-wrap{max-width:var(--max-width);margin:0 auto}
+    .section-title{color:var(--brand-red);font-size:22px;margin:0 0 10px}
+    .lead{color:var(--muted);line-height:1.6;margin-top:0}
+    .two-col{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}
+    .col-main{flex:1 1 62%;min-width:260px}
+    .col-side{flex:1 1 36%;min-width:240px}
+    .image-container img{width:100%;height:260px;object-fit:cover;border-radius:10px}
+
+    .service-card{display:flex;gap:14px;margin-bottom:16px;align-items:center;background:#fff;padding:12px;border-radius:10px;box-shadow:0 8px 22px rgba(15,25,40,0.04)}
+    .service-card img{width:120px;height:80px;object-fit:cover;border-radius:8px}
+
+    .embed-wrap iframe{width:100%;border:0;border-radius:8px;box-shadow:0 8px 20px rgba(12,18,30,0.06)}
+
+    /* Reviews */
+    .reviews-wrap{background:#fff;padding:22px;border-radius:10px;box-shadow:0 8px 24px rgba(12,18,30,0.04)}
+
+    /* Footer */
+    footer{background:var(--brand-dark);color:#e6eef8;padding:28px 18px}
+    .footer-inner{max-width:var(--max-width);margin:0 auto;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;background:#fff;border-radius:50%;margin-right:8px}
+    .social a i{color:#111}
+    .site-copy{font-size:13px;color:#b9c9e6}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .desktop-nav{display:none}
+      .mobile-toggle{display:block}
+      .hero{height:70vh}
+      header{padding:0 12px}
+    }
+    @media (max-width:640px){
+      .col-main,.col-side{flex:1 1 100%}
+      .image-container img{height:auto;min-height:180px}
+      .mobile-drawer{width:88vw;right:-88vw}
+      .mobile-drawer.open{right:0}
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header id="site-header" role="banner">
+    <div class="logo-wrap">
+      <a href="/" aria-label="G Force Tyres home"><img src="https://gforcetyres.co.uk/wp-content/uploads/2022/09/gforce-logo.png" alt="G Force Tyres logo"></a>
+      <div class="brand">G Force Tyres — MOT Test & Tyre Shop Aldershot</div>
+    </div>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#book">Book</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="mobile-toggle" id="mobile-toggle" aria-label="Open menu" aria-controls="mobile-drawer" aria-expanded="false">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <a class="cta-phone" href="tel:+441252323077">Call 01252 323077</a>
+  </header>
+
+  <!-- Mobile slide-in drawer -->
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <button class="close-btn" id="drawer-close" aria-label="Close menu"><i class="fas fa-times" style="color:#fff;font-size:20px"></i></button>
+    <div style="margin-top:6px;color:#fff;font-weight:700">G Force Tyres</div>
+    <nav aria-label="Mobile navigation">
+      <a href="#home" class="drawer-link">Home</a>
+      <a href="#services" class="drawer-link">Services</a>
+      <a href="#book" class="drawer-link">Book</a>
+      <a href="#reviews" class="drawer-link">Reviews</a>
+      <a href="#contact" class="drawer-link">Contact</a>
+    </nav>
+    <div style="margin-top:18px;color:#cfcfcf">
+      <div style="margin-bottom:8px">183 Ash Road, Aldershot GU12 4DD</div>
+      <div style="margin-bottom:8px"><a href="tel:+441252323077" style="color:#fff">01252 323077</a></div>
+      <div class="drawer-footer">Follow us:
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <a href="https://www.facebook.com/gforcetyresuk/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook" style="color:#fff;font-size:18px"></i></a>
+          <a href="https://www.instagram.com/gforcetyres/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" style="color:#fff;font-size:18px"></i></a>
+          <a href="https://www.tiktok.com/@g_force_tyres?lang=en" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok" style="color:#fff;font-size:18px"></i></a>
+          <a href="https://www.youtube.com/@Gforceautocare" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube" style="color:#fff;font-size:18px"></i></a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main content -->
+  <main id="home" role="main" style="margin-top:68px">
+    <section class="hero" style="background-image:url('https://cdn.whocanfixmycar.com/avatars/600/4659b6af55a4cb26bd6d8b2a533063c1e376027a24209b7bc3548816dd85244c.jpg');">
+      <div class="hero-inner container">
+        <h1>G Force Tyres — MOT Test & Tyre Shop in Aldershot </h1>
+        <p>Expert MOT testing, professional tyre fitting, wheel alignment and trusted car repairs — family-run workshop, honest pricing and fast service.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:+441252323077">Call Now: 01252 323077</a>
+          <a class="btn btn-outline" href="#book">Book Online</a>
+          <a class="btn btn-outline" href="https://maps.app.goo.gl/a74gY93UVQ8oB65ZA" target="_blank" rel="noopener">Find on Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container section-wrap">
+        <h2 class="section-title"> <a href="https://sites.google.com/view/gforcetyres/home">Professional MOT Testing & Tyre Services in Aldershot</a></h2>
+        <p class="lead">Located at <strong>183 Ash Road, Aldershot GU12 4DD</strong>, <strong>G Force Tyres</strong> is your local DVSA-approved MOT and tyre specialist. We deliver MOTs, tyre fitting, wheel balancing, alignment, diagnostics, brakes, suspension and general repairs — all with transparency and fair pricing.</p>
+      </div>
+
+      <div class="container">
+        <div class="two-col">
+          <div class="col-main">
+            <h2 class="section-title" id="section-servicing">Expert Car Servicing & Repairs</h2>
+            <h3 class="sub-title">Interim & Full Servicing</h3>
+            <p class="lead">We perform interim, full and major services to manufacturer standards — oil & filter replacement, multi-point safety checks, fluid top-ups and service scheduling to keep your vehicle reliable.</p>
+
+            <h3 class="sub-title">Diagnostics & Repairs</h3>
+            <p class="lead">Modern OBD diagnostics for engine, ABS, airbag and transmission faults. We produce clear reports and itemised quotes before any work starts. Repairs include brakes, suspension, exhausts, clutch and gearbox work.</p>
+
+            <h3 class="sub-title">Why choose G Force Tyres?</h3>
+            <ul>
+              <li>DVSA-approved MOT centre</li>
+              <li>Same-day tyre fitting where stock allows</li>
+              <li>Transparent, itemised quotes</li>
+              <li>Experienced, friendly technicians</li>
+            </ul>
+          </div>
+
+          <aside class="col-side">
+            <div class="image-container">
+              <img src="https://lh3.googleusercontent.com/p/AF1QipNgT19Bw4jzwNeQJa0oMC188dObqzb44Ds-OaKl=w243-h174-n-k-no-nu" alt="Workshop interior" loading="lazy">
+            </div>
+            <div style="margin-top:14px;font-size:15px">
+              <strong>Address</strong><br>
+              183 Ash Road, Aldershot GU12 4DD<br><br>
+              <strong>Phone:</strong> <a href="tel:+441252323077">01252 323077</a><br>
+              <strong>Email:</strong> <a href="mailto:info@gforcetyres.co.uk">info@gforcetyres.co.uk</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="container" style="margin-top:22px">
+        <h2 class="section-title" style="text-align:center">Our Comprehensive Services</h2>
+
+        <article class="service-card" aria-labelledby="tyres-title">
+          <img src="https://lh3.googleusercontent.com/p/AF1QipMEG8P3cQ5iACEh9JbuTrIhAfiM1Haqmf34mVl9=s1360-w1360-h1020-rw" alt="Tyre fitting">
+          <div>
+            <h3 id="tyres-title" class="sub-title">Tyres — Budget, Premium & Part-Worn</h3>
+            <p class="lead">We stock tyres from leading manufacturers and provide precise fitting, balancing and alignment for maximum safety and tyre life.</p>
+          </div>
+        </article>
+
+        <article class="service-card" aria-labelledby="servicing-title">
+          <img src="https://lh3.googleusercontent.com/p/AF1QipOlBYi2nvPDt-mCf7kUi2Q_r_9zx2Rb5qs70i4m=s1360-w1360-h1020-rw" alt="Servicing">
+          <div>
+            <h3 id="servicing-title" class="sub-title">Car Servicing</h3>
+            <p class="lead">Interim, full and major services using quality parts and following manufacturer schedules to protect warranties.</p>
+          </div>
+        </article>
+
+        <article class="service-card" aria-labelledby="repairs-title">
+          <img src="https://lh3.googleusercontent.com/p/AF1QipPxo6VnR1ljHlKmuAIfqhTTTKWdPQRQfpO-ukko=w141-h101-n-k-no-nu" alt="Repairs">
+          <div>
+            <h3 id="repairs-title" class="sub-title">Car Repairs</h3>
+            <p class="lead">Brake replacements, suspension and steering repairs, exhaust work, clutch and gearbox services — with clear quotes and workmanship guarantee.</p>
+          </div>
+        </article>
+
+        <article class="service-card" aria-labelledby="mot-title">
+          <img src="https://lh3.googleusercontent.com/p/AF1QipNV8POJIwJDiOv9OOrQblJMQnJEednax9PFQEwP=w141-h177-n-k-no-nu" alt="MOT">
+          <div>
+            <h3 id="mot-title" class="sub-title">MOT Testing</h3>
+            <p class="lead">Full DVSA MOTs covering lights, brakes, steering, suspension, emissions and tyres. Failures repaired and rapid retest service available.</p>
+          </div>
+        </article>
+
+        <article class="service-card" aria-labelledby="diag-title">
+          <img src="https://lh3.googleusercontent.com/p/AF1QipPCKefZz6kni90MHOnoWCw-zL2x7O5Z1EO7MwfK=s1360-w1360-h1020-rw" alt="Diagnostics">
+          <div>
+            <h3 id="diag-title" class="sub-title">Vehicle Diagnostics</h3>
+            <p class="lead">Advanced diagnostics for engine, transmission, ABS, airbags and electrical systems with clear reporting and repair options.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="book">
+      <div class="container">
+        <h2 class="section-title">Book Your Appointment</h2>
+        <div class="two-col">
+          <div class="col-main">
+            <p class="lead">Use the form below to request an MOT, tyre fitting or service. Provide your vehicle make/model and preferred dates and we'll contact you to confirm.</p>
+            <div class="embed-wrap" style="margin-top:12px">
+              <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdGKHE_0FRInecE_Hu_n5V6tPdsb--leNp3QrAh9qTTBY7Prw/viewform?embedded=true" width="100%" height="1000" loading="lazy"></iframe>
+            </div>
+          </div>
+
+          <aside class="col-side" style="min-width:260px">
+            <div style="background:#f7f8fb;padding:16px;border-radius:10px;border:1px solid #eef3f8">
+              <div style="display:flex;gap:12px;align-items:center">
+                <img src="https://gforcetyres.co.uk/wp-content/uploads/2022/09/gforce-logo.png" alt="G Force Tyres" style="height:64px">
+                <div>
+                  <div style="font-weight:700">G Force Tyres</div>
+                  <div style="color:var(--muted)">183 Ash Road, Aldershot GU12 4DD</div>
+                </div>
+              </div>
+              <div style="margin-top:12px">
+                <div><strong>Phone:</strong> <a href="tel:+441252323077">01252 323077</a></div>
+                <div style="margin-top:6px"><strong>Email:</strong> <a href="mailto:info@gforcetyres.co.uk">info@gforcetyres.co.uk</a></div>
+              </div>
+            </div>
+
+            <div style="margin-top:14px">
+              <h3 class="sub-title">Opening Hours</h3>
+              <p class="lead">Mon – Sat: 08:30 – 18:00<br>Sun: Closed</p>
+              <a class="btn btn-outline" href="#contact" style="display:inline-block;margin-top:8px">Contact & Find Us</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="media">
+      <div class="container">
+        <h2 class="section-title">Service Guides & Schedule</h2>
+        <div class="embed-wrap" style="margin-bottom:16px">
+          <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTmAy4BG0wnntXE8B9ARz9gAKV8UuXrMVrRCyL6oPYjmoBJ7Ahrcv4W9bf6dSp9e4B_-ekIt5nJ_VYO/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="100%" height="420" allowfullscreen="true" loading="lazy"></iframe>
+        </div>
+
+        <div class="two-col" style="gap:18px">
+          <div class="col-main">
+            <div class="embed-wrap" style="margin-bottom:14px">
+              <iframe src="https://docs.google.com/drawings/d/14XlOCH9Gh1r334Q-57LEQbv4xHeRPKfXZzdTWQe59wo/edit?usp=sharing" width="100%" height="420" loading="lazy"></iframe>
+            </div>
+            <div class="embed-wrap">
+              <iframe src="https://docs.google.com/document/d/e/2PACX-1vSAVoX24BUArE7KgKuzrFEFOR_gR_Nk-B-oasN81D-a_AlH9gmr5rVpBiIwPSaiF2cqJ1ADfft-1pHq/pub?embedded=true" width="100%" height="420" loading="lazy"></iframe>
+            </div>
+          </div>
+
+          <aside class="col-side">
+            <div class="embed-wrap" style="margin-bottom:14px">
+              <iframe src="https://calendar.google.com/calendar/embed?src=eleanorofficial12%40gmail.com&ctz=Asia%2FKarachi" style="border:0" width="100%" height="240" frameborder="0" scrolling="no" loading="lazy"></iframe>
+            </div>
+            <div class="embed-wrap">
+              <iframe src="https://www.google.com/maps/d/embed?mid=1N5EB3FAWTWHLU_zLNPfhylXz54miRIQ&ehbc=2E312F" width="100%" height="200" loading="lazy"></iframe>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <h2 class="section-title" style="text-align:center">⭐ What Our Customers Say</h2>
+        <div style="margin-top:18px" class="reviews-wrap">
+          <script type="text/javascript" src="https://grwapi.net/widget.min.js" async></script>
+          <div class="review-widget_net" data-uuid="5bc32303-e3f7-47a1-8695-55e7e72fe081" data-template="2" data-lang="en" data-theme="light">Unable to load widget</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Business Details & Find Us</h2>
+        <div class="two-col">
+          <div class="col-main">
+            <p class="lead"><strong>Company Name:</strong> G Force Tyres - MOT Test & Tyre Shop Aldershot</p>
+            <p class="lead"><strong>Address:</strong> 183 Ash Road, Aldershot GU12 4DD, United Kingdom</p>
+            <p class="lead"><strong>Phone:</strong> <a href="tel:+441252323077">01252 323077</a></p>
+            <p class="lead"><strong>Email:</strong> <a href="mailto:info@gforcetyres.co.uk">info@gforcetyres.co.uk</a></p>
+            <p class="lead">GMB Listing: <a href="https://maps.app.goo.gl/a74gY93UVQ8oB65ZA" target="_blank" rel="noopener">Open Google Maps</a></p>
+
+            <div style="margin-top:14px" class="embed-wrap">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d4995.505858990171!2d-0.742632!3d51.242045!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNTHCsDE0JzMxLjMiTiAwwrA0NCczMy4zIlc!5e0!3m2!1sen!2sus!4v1761303813536!5m2!1sen!2sus" width="100%" height="350" style="border:0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <aside class="col-side">
+            <h3 class="sub-title">Quick Links</h3>
+            <ul style="padding-left:18px;color:var(--muted)">
+              <li><a href="#book">Book MOT / Tyres</a></li>
+              <li><a href="#services">View Services</a></li>
+              <li><a href="#reviews">Customer Reviews</a></li>
+              <li><a href="https://gforcetyres.co.uk" target="_blank" rel="noopener">Official website</a></li>
+            </ul>
+
+            <div style="margin-top:16px">
+              <h3 class="sub-title">Follow us</h3>
+              <div style="display:flex;gap:10px;align-items:center">
+                <a href="https://www.facebook.com/gforcetyresuk/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook" style="font-size:26px;color:#3b5998"></i></a>
+                <a href="https://www.instagram.com/gforcetyres/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" style="font-size:26px;color:#C13584"></i></a>
+                <a href="https://www.tiktok.com/@g_force_tyres?lang=en" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok" style="font-size:26px;color:#111"></i></a>
+                <a href="https://www.youtube.com/@Gforceautocare" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube" style="font-size:26px;color:#ff0000"></i></a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <div>
+        <img src="https://gforcetyres.co.uk/wp-content/uploads/2022/09/gforce-logo.png" alt="G Force Tyres logo" style="height:44px;margin-bottom:6px;display:block">
+        <div class="site-copy">© <span id="year"></span> G Force Tyres — 183 Ash Road, Aldershot GU12 4DD — <a href="tel:+441252323077" style="color:#e6eef8">01252 323077</a></div>
+      </div>
+
+      <div style="text-align:right">
+        <div style="display:flex;align-items:center;justify-content:flex-end;gap:8px">
+          <a href="https://www.facebook.com/gforcetyresuk/" target="_blank" rel="noopener" title="Facebook"><i class="fa-brands fa-facebook" style="color:#fff;font-size:20px"></i></a>
+          <a href="https://www.instagram.com/gforcetyres/" target="_blank" rel="noopener" title="Instagram"><i class="fa-brands fa-instagram" style="color:#fff;font-size:20px"></i></a>
+          <a href="https://www.tiktok.com/@g_force_tyres?lang=en" target="_blank" rel="noopener" title="TikTok"><i class="fa-brands fa-tiktok" style="color:#fff;font-size:20px"></i></a>
+          <a href="https://www.youtube.com/@Gforceautocare" target="_blank" rel="noopener" title="YouTube"><i class="fa-brands fa-youtube" style="color:#fff;font-size:20px"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mobile drawer controls
+    (function(){
+      const toggle = document.getElementById('mobile-toggle');
+      const drawer = document.getElementById('mobile-drawer');
+      const closeBtn = document.getElementById('drawer-close');
+      const drawerLinks = document.querySelectorAll('.mobile-drawer a, .drawer-link');
+
+      function openDrawer(){
+        drawer.classList.add('open');
+        drawer.setAttribute('aria-hidden','false');
+        toggle.setAttribute('aria-expanded','true');
+        // prevent body scroll
+        document.documentElement.style.overflow = 'hidden';
+        document.body.style.overflow = 'hidden';
+      }
+      function closeDrawer(){
+        drawer.classList.remove('open');
+        drawer.setAttribute('aria-hidden','true');
+        toggle.setAttribute('aria-expanded','false');
+        document.documentElement.style.overflow = '';
+        document.body.style.overflow = '';
+      }
+
+      toggle.addEventListener('click', function(e){
+        if(drawer.classList.contains('open')) closeDrawer(); else openDrawer();
+      });
+      closeBtn.addEventListener('click', closeDrawer);
+
+      // close on link click and smooth scroll
+      drawerLinks.forEach(link => {
+        link.addEventListener('click', function(e){
+          // close drawer first
+          closeDrawer();
+          // allow anchor default (smooth scroll implemented below)
+        });
+      });
+
+      // close by clicking outside drawer on mobile
+      document.addEventListener('click', function(e){
+        if(!drawer.contains(e.target) && !toggle.contains(e.target) && drawer.classList.contains('open') && window.innerWidth <= 980){
+          closeDrawer();
+        }
+      });
+
+      // keyboard escape to close
+      document.addEventListener('keydown', function(e){
+        if(e.key === 'Escape' && drawer.classList.contains('open')) closeDrawer();
+      });
+    })();
+
+    // sticky header shadow on scroll
+    (function(){
+      const header = document.getElementById('site-header');
+      window.addEventListener('scroll', function(){
+        if(window.scrollY > 8) header.style.boxShadow = '0 8px 26px rgba(10,10,10,0.12)';
+        else header.style.boxShadow = 'none';
+      });
+    })();
+
+    // smooth anchor scrolling
+    (function(){
+      const links = document.querySelectorAll('a[href^="#"]');
+      for(const link of links){
+        link.addEventListener('click', function(e){
+          const href = this.getAttribute('href');
+          if(href.length > 1){
+            e.preventDefault();
+            const el = document.querySelector(href);
+            if(el){
+              const top = el.getBoundingClientRect().top + window.pageYOffset - 64; // header offset
+              window.scrollTo({top, behavior:'smooth'});
+            }
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
